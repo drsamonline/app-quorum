@@ -1,5 +1,11 @@
 # Quorum
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-quorum — Group decisions you can prove, with no server." width="100%">
+</p>
+<!-- visual:end -->
+
 Signed votes, a tally that names what it rejected, and a **root anyone can recompute** — character for
 character.
 
